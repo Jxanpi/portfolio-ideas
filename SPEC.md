@@ -1,7 +1,7 @@
 # Shared spec for every template
 
 Every folder in `templates/` is a **self-contained Astro starter** that someone can copy alone
-(`npm create astro@latest -- --template JeanpiDev/portfolio-ideas/templates/<name>`). No shared
+(`npm create astro@latest -- --template Jxanpi/portfolio-ideas/templates/<name>`). No shared
 packages, no workspace links: duplicate small helpers instead.
 
 ## Stack (all templates)

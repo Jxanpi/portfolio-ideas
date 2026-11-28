@@ -35,7 +35,7 @@ and ship it.
 ## Quick start
 
 ```bash
-npm create astro@latest -- --template JeanpiDev/portfolio-ideas/templates/generative-ui
+npm create astro@latest -- --template Jxanpi/portfolio-ideas/templates/generative-ui
 cd <your-project>
 npm install
 npm run dev
